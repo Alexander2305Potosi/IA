@@ -1,0 +1,6 @@
+server:
+  port: 8081
+
+github:
+  api:
+    base-url: "https://api.github.com"

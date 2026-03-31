@@ -1,0 +1,8 @@
+dependencyResolutionManagement {
+    versionCatalogs {
+        create("libs") {
+            from(files("../ms_central_libraries/gradle/libs.versions.toml"))
+        }
+    }
+}
+rootProject.name = 'ms_github_client'

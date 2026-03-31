@@ -1,0 +1,20 @@
+[versions]
+# Orquestador Principal
+spring-boot = "3.4.0"
+spring-dependency-management = "1.1.7"
+
+# Herramientas y Seguridad
+owasp-dependencycheck = "12.2.0"
+junit = "1.12.2"
+
+[libraries]
+# Dependencias
+spring-boot-starter-webflux = { group = "org.springframework.boot", name = "spring-boot-starter-webflux", version.ref = "spring-boot" }
+spring-boot-starter-test = { group = "org.springframework.boot", name = "spring-boot-starter-test", version.ref = "spring-boot" }
+junit-platform-launcher = { group = "org.junit.platform", name = "junit-platform-launcher", version.ref = "junit" }
+
+[plugins]
+# Plugins
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version.ref = "spring-dependency-management" }
+owasp-dependencycheck = { id = "org.owasp.dependencycheck", version.ref = "owasp-dependencycheck" }
